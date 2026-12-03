@@ -1,0 +1,26 @@
+#
+# Espressif IoT Development Framework Configuration
+#
+#
+# Component config
+#
+#
+# Zigbee
+#
+CONFIG_ZB_ENABLED=y
+#
+# Device type: Coordinator/Router (default) - ZCZR.
+# Device type: End Device - ZED.
+#
+CONFIG_ZB_ZCZR=y
+#
+# Radio: native 802.15.4 radio.
+#
+CONFIG_ZB_RADIO_NATIVE=y
+# end of Radio
+
+# end of Zigbee
+
+# end of Component config
+
+# end of Espressif IoT Development Framework Configuration

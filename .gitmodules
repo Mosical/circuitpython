@@ -431,3 +431,6 @@
 	path = lib/lvgl
 	url = https://github.com/adafruit/lvgl.git
 	branch = circuitpython-v9.6
+[submodule "ports/espressif/esp-zigbee-sdk"]
+	path = ports/espressif/esp-zigbee-sdk
+	url = https://github.com/espressif/esp-zigbee-sdk.git
