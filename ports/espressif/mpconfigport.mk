@@ -117,7 +117,7 @@ CIRCUITPY_WIFI ?= 1
 CIRCUITPY_SOCKETPOOL_IPV6 ?= 1
 
 # Zigbee support for boards with a native IEEE802154 radio
-CIRCUITPY_ZIGBEE ?= $(if $(filter esp32c5 esp32c6 esp32h2 esp32c61,$(IDF_TARGET)),1,0)
+CIRCUITPY_ZIGBEE ?= $(if $(filter esp32c5 esp32c6 esp32h2,$(IDF_TARGET)),1,0)
 
 # Conditionally turn off modules/features per chip type
 #### esp32 ############################################################
